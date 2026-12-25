@@ -3,8 +3,8 @@ Device Health Monitor is a lightweight Windows diagnostic batch tool that checks
 
 ## Getting Started
 
-To run the application, locate `script_name.bat` in the root directory and double-click it, or execute it directly via Command Prompt:
+To run the application, locate `Device-Health-Monitor(.bat).bat` in the root directory and double-click it, or execute it directly via Command Prompt:
 
 ```cmd
-.\script_name.bat
+.\Device-Health-Monitor(.bat).bat
 ```
